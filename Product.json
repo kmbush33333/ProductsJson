@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "name": "Mirrored crochet dress",
+    "sku": "MFPRO04719_0515",
+    "color": "Red",
+    "price": 770.0,
+    "imageURL": "",
+    "productURL": "https://us.maje.com/en/p/mirrored-crochet-dress/MFPRO04719_0515.html"
+  },
+  {
+    "id": 2,
+    "name": "Mirrored crochet dress",
+    "sku": "MFPRO04718_10",
+    "color": "White",
+    "price": 610.0,
+    "imageURL": "",
+    "productURL": "https://us.maje.com/en/p/mirrored-crochet-dress/MFPRO04718_10.html"
+  },
+  {
+    "id": 3,
+    "name": "Platform sandals",
+    "sku": "MFACH00870_0130",
+    "color": "Beige",
+    "price": 380.0,
+    "imageURL": "",
+    "productURL": "https://us.maje.com/en/p/platform-sandals/MFACH00870_0130.html"
+  },
+  {
+    "id": 4,
+    "name": "Rhinestone crochet maxi dress",
+    "sku": "MFPRO04621_10",
+    "color": "White",
+    "price": 675.0,
+    "imageURL": "",
+    "productURL": "https://us.maje.com/en/p/rhinestone-crochet-maxi-dress/MFPRO04621_10.html"
+  },
+  {
+    "id": 5,
+    "name": "Floral crochet dress",
+    "sku": "MFPRO04661_O029",
+    "color": "Brown/Blue",
+    "price": 450.0,
+    "imageURL": "",
+    "productURL": "https://us.maje.com/en/p/floral-crochet-dress/MFPRO04661_O029.html"
+  },
+  {
+    "id": 6,
+    "name": "Backless guipure maxi dress",
+    "sku": "MFPRO04798_0201",
+    "color": "Blue",
+    "price": 645.0,
+    "imageURL": "",
+    "productURL": "https://us.maje.com/en/p/backless-guipure-maxi-dress/MFPRO04798_0201.html"
+  },
+  {
+    "id": 7,
+    "name": "Shirt dress with contrast belt",
+    "sku": "MFPRO04511_10",
+    "color": "White",
+    "price": 415.0,
+    "imageURL": "",
+    "productURL": "https://us.maje.com/en/p/shirt-dress-with-contrast-belt/MFPRO04511_10.html"
+  },
+  {
+    "id": 8,
+    "name": "Eyelet pleated maxi dress",
+    "sku": "MFPRO04553_0259",
+    "color": "Pale Yellow",
+    "price": 530.0,
+    "imageURL": "",
+    "productURL": "https://us.maje.com/en/p/eyelet-pleated-maxi-dress/MFPRO04553_0259.html"
+  },
+  {
+    "id": 9,
+    "name": "Jacquard knit short dress",
+    "sku": "MFPRO04568_0259",
+    "color": "Pale Yellow",
+    "price": 480.0,
+    "imageURL": "",
+    "productURL": "https://us.maje.com/en/p/jacquard-knit-short-dress/MFPRO04568_0259.html"
+  },
+  {
+    "id": 10,
+    "name": "Short tweed dress",
+    "sku": "MFPRO04520_0201",
+    "color": "Blue",
+    "price": 480.0,
+    "imageURL": "",
+    "productURL": "https://us.maje.com/en/p/short-tweed-dress/MFPRO04520_0201.html"
+  },
+  {
+    "id": 11,
+    "name": "Zigzag crochet dress",
+    "sku": "MFPRO04684_U026",
+    "color": "Brown/White",
+    "price": 415.0,
+    "imageURL": "",
+    "productURL": "https://us.maje.com/en/p/zigzag-crochet-dress/MFPRO04684_U026.html"
+  }
+]
